@@ -1,0 +1,185 @@
+# ============================================================
+#   .gitignore — India Sales Analytics Project
+#   Python | Data Science | Power BI | Windows
+# ============================================================
+
+
+# ─────────────────────────────────────────────
+# 🐍 PYTHON
+# ─────────────────────────────────────────────
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+# Distribution / packaging
+.eggs/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+coverage.xml
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# PyCharm / IDE settings
+.idea/
+*.iml
+
+# VS Code settings
+.vscode/
+*.code-workspace
+
+# mypy / type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+
+# ─────────────────────────────────────────────
+# 📊 DATA FILES (large files — keep raw data local)
+# ─────────────────────────────────────────────
+
+# Raw data — too large for GitHub
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.json
+data/raw/*.parquet
+
+# Keep the cleaned data (small) — OPTIONAL
+# If cleaned data is also large, uncomment below:
+# data/cleaned/*.csv
+
+# Temporary data files
+*.tmp
+*.bak
+*.swp
+*.sav
+
+
+# ─────────────────────────────────────────────
+# 📈 POWER BI FILES
+# ─────────────────────────────────────────────
+
+# Power BI Desktop file (can be large — optional to track)
+# Comment this out if you WANT to push .pbix to GitHub
+*.pbix
+
+# Power BI backup files
+*.pbix.bak
+
+# Power BI exported files (generate these on demand)
+dashboard/*.pdf
+dashboard/*.pptx
+
+
+# ─────────────────────────────────────────────
+# 🖼️ GENERATED OUTPUT FILES
+# ─────────────────────────────────────────────
+
+# Generated chart images (recreated by running scripts)
+images/*.png
+images/*.jpg
+images/*.jpeg
+images/*.svg
+
+# Generated reports (recreated by running scripts)
+reports/*.csv
+reports/*.xlsx
+
+
+# ─────────────────────────────────────────────
+# 🌐 DASHBOARD GENERATED FILES
+# ─────────────────────────────────────────────
+
+# Generated HTML dashboard (recreated by running pipeline)
+dashboard/index.html
+
+
+# ─────────────────────────────────────────────
+# 🪟 WINDOWS SYSTEM FILES
+# ─────────────────────────────────────────────
+
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.url
+
+
+# ─────────────────────────────────────────────
+# 📦 NODE / NPM (if any JS tools used)
+# ─────────────────────────────────────────────
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+
+# ─────────────────────────────────────────────
+# 🔐 SECRETS & ENVIRONMENT
+# ─────────────────────────────────────────────
+
+.env
+.env.local
+.env.production
+secrets.py
+config_local.py
+*.key
+*.pem
+
+
+# ─────────────────────────────────────────────
+# 📝 LOGS
+# ─────────────────────────────────────────────
+
+*.log
+logs/
+*.out
+
+
+# ─────────────────────────────────────────────
+# 🗜️ COMPRESSED FILES
+# ─────────────────────────────────────────────
+
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+
+# ─────────────────────────────────────────────
+# ✅ FILES TO ALWAYS INCLUDE (force track)
+# ─────────────────────────────────────────────
+
+# Keep these even if parent folder is ignored:
+!data/raw/.gitkeep
+!data/cleaned/.gitkeep
+!images/.gitkeep
+!reports/.gitkeep
+!dashboard/.gitkeep
